@@ -1,29 +1,36 @@
 {
   "expo": {
-    "name": "Discount",
-    "slug": "Discount",
-    "version": "1.0.0",
+    "name": "ShopNote",
+    "slug": "ShopNote",
+    "version": "3.1.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#667eea"
     },
+    "assetBundlePatterns": [
+      "assets/**"
+    ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "nina.clemen.cafe"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#667eea"
       },
-      "edgeToEdgeEnabled": true
+      "package": "nina.clemen.cafe",
+      "versionCode": 105,
+      "jsEngine": "jsc"
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "extra": {
+      "eas": {
+        "projectId": "f24228f6-9495-4113-914c-5c842e094a13"
+      }
     }
   }
 }

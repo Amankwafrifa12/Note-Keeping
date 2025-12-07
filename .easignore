@@ -1,0 +1,33 @@
+﻿# Development files
+*.md
+*.log
+.git
+.vscode
+.idea
+
+# Test files
+**/__tests__
+**/__mocks__
+*.test.*
+*.spec.*
+
+# Documentation
+docs/
+GOOGLE_PLAY_SUBMISSION.md
+KEYSTORE_RESET_GUIDE.md
+DATA_SAFETY.md
+DATABASE_IMPLEMENTATION.md
+PLAY_STORE_KEY_RESET.md
+
+# Unused legacy files
+App.js
+AboutScreen.js
+PrivacyPolicy.js
+
+# Build artifacts
+.expo
+android/build
+ios/build
+
+# Feature graphics (not needed in bundle)
+assets/feature*.png
